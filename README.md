@@ -1,8 +1,8 @@
 # One Line to Your Past Self Before That Trade
 
-[![make.fun](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/badge.svg)](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
-[![competition](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/competition.svg)](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
-[![prize](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/prize.svg)](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![make.fun](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966.svg)](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/musefixi/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/rank.svg)](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/musefixi/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/reward.svg)](https://make.fun/c/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
 
 One line addressed to my past self, moments before that trade — the warning that would have saved me.
 
